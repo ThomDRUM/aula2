@@ -1,0 +1,21 @@
+body{
+    font-family: fantasy;
+}
+
+p{
+    color: deeppink;
+}
+
+body {
+  text-align: center;
+}
+
+img{
+    border-radius: 20px;
+    box-shadow: 5px 5px 60px;
+}
+
+#rodape{
+    background-color: chocolate;
+    font-size: larger;
+}
